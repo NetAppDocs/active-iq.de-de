@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: task_view_value_insights_dashboard.html 
-keywords: value insights, health, savings, stability, security, ontap systems 
+keywords: value insights, health, savings, stability, security, ontap, e-series, storagegrid 
 summary: Im Value Insights Dashboard sind Informationen zu Gesundheit, Einsparungen, Stabilität und Sicherheit Ihres ONTAP Systems verfügbar. 
 ---
 = Das Value Insights Dashboard anzeigen
@@ -16,11 +16,11 @@ summary: Im Value Insights Dashboard sind Informationen zu Gesundheit, Einsparun
 
 
 [role="lead"]
-Im Value Insights Dashboard sind Informationen zu Gesundheit, Einsparungen, Stabilität und Sicherheit Ihres ONTAP Systems verfügbar.
+Im Value Insights Dashboard stehen Systemstatusbewertungen, Einsparungen sowie Informationen zu Stabilität und Sicherheit für Ihre E-Series, ONTAP und StorageGRID Systeme zur Verfügung.
 
 .Schritte
 . *Kundenerfolg > Wertanalyse* auswählen.
-. Im Bereich *Gesamtstatus und wie NetApp helfen kann* kann der Gesamtstatus Ihres ONTAP-Systems als Prozentsatz angezeigt werden. Dieser Wert basiert auf den KPIs.
+. Im Bereich *Gesamtzustand und wie NetApp helfen kann* können Sie den Gesamtzustandswert Ihrer E-Series, ONTAP und StorageGRID Systeme als Prozentsatz anzeigen. Dieser Wert basiert auf den KPIs.
 +
 ** *Weitere Empfehlungen* zeigt alle KPIs an:
 +

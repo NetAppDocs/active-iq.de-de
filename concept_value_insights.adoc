@@ -16,14 +16,14 @@ summary: Bietet Informationen über den allgemeinen Gesundheitszustand, die Eins
 
 
 [role="lead"]
-Die Funktion „Value Insights“ fasst Informationen zu Systemzustand, Einsparungen, Stabilität und Sicherheit Ihres ONTAP Systems zusammen. Diese Informationen ermöglichen eine Verbesserung von Systemzustand und Leistung durch eine kontinuierliche, datengestützte Betrachtung Ihrer ONTAP Umgebung.
+Die Funktion „Value Insights“ fasst die Gesamtbewertung des Systemstatus, Einsparungen, Stabilität und Sicherheitsinformationen für Ihre E-Series, ONTAP und StorageGRID Systeme zusammen. Anhand dieser Informationen lassen sich die Bewertung des Systemstatus und die Performance durch eine kontinuierliche, datengestützte Sicht auf Ihre E-Series, ONTAP und StorageGRID Umgebung verbessern.
 
 
-NOTE: Value Insights ist nur für ONTAP Systeme verfügbar.
+NOTE: Value Insights ist für E-Series, ONTAP und StorageGRID Systeme verfügbar.
 
 Value Insights stellt die folgenden Informationen bereit:
 
-* Der Gesamtzustand Ihres ONTAP Systems ist eine Gesundheitskennzahl, die sich aus neun wichtigen Leistungsindikatoren zusammensetzt. Jeder Abschnitt enthält eine detaillierte Aufschlüsselung der KPIs und der Bewertung.
+* Der allgemeine Systemstatus Ihres Systems ist eine Kennzahl für den Systemstatus, die aus neun zentralen Performanceindikatoren besteht. Jeder Abschnitt enthält eine detaillierte Aufschlüsselung der KPIs und der jeweiligen Punktzahl.
 * Die Kennzahlen zu Einsparungen und Stabilität zeigen, wie durch effiziente Ressourcennutzung Kapazitäts- und Speichereinsparungen erzielt werden können. Zugriff auf Trendinformation zur Speicherverfügbarkeit und zu ungeplanten Ausfallzeiten, einschließlich der Möglichkeit, EMS-Dateien herunterzuladen.
 * Die Sicherheits- und Zukunftsplanung beschreibt die vermiedenen Risiken und verhinderten Probleme. Die Kosteneinsparungen werden anhand der Speichereffizienz berechnet.
 * Maximize infrastructure value empfiehlt zusätzliche Funktionen, um die Infrastrukturleistung weiter zu verbessern und eine optimale Effizienz zu erreichen.
