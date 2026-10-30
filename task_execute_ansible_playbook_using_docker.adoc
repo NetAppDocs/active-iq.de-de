@@ -75,6 +75,6 @@ NOTE: Wenn es eine Reihe von Clustern mit unterschiedlichen Anmeldedaten gibt, m
 
 
 
-Weitere Informationen zum Befehl *ansible-Playbook* finden Sie im link:https://docs.ansible.com/ansible/latest/cli/ansible-playbook.html["Ansible Playbook-Dokumentation"^] Informationen zum Ausführen des Ansible-Playbooks im Check-Modus (Dry Run) finden Sie unter link:https://docs.ansible.com/ansible/latest/user_guide/playbooks_checkmode.html["Ansible: Prüfen Sie den Modus"^].
+Weitere Informationen zum Befehl *ansible-playbook* enthält die link:https://docs.ansible.com/projects/ansible/latest/cli/ansible-playbook.html["Ansible Playbook-Dokumentation"^], Informationen zur Ausführung des Ansible playbook im Prüfmodus (Testlauf) enthält link:https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_checkmode.html["Ansible: Prüfen Sie den Modus"^].
 
 Informationen zum Ansible Playbook finden Sie nach dem Ausführen des Ansible -Playbook im link:task_validate_firmware_installation.html["Validieren Der Firmware-Installation"] Für Anweisungen nach der Ausführung.
